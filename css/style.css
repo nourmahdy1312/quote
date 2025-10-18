@@ -1,0 +1,7 @@
+.change:hover{
+    background-color: #008000;
+}
+.change{
+    background-color: blue;
+    transition: all 1s;
+}
